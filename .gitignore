@@ -1,0 +1,15 @@
+# Local Unity game files and analysis output
+unity-inventory.json
+*.unitypackage
+*_Data/
+GameAssembly.dll
+UnityPlayer.dll
+*.assets
+*.bundle
+*.resource
+*.resS
+*.bank
+*.bytes
+*.ipa
+*.xcarchive/
+DerivedData/
